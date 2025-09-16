@@ -1,0 +1,30 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="SecureNot" GeneratedClassName="Settings1">
+  <Profiles />
+  <Settings>
+    <Setting Name="password" Type="System.String" Scope="User">
+      <Value Profile="(Default)" />
+    </Setting>
+    <Setting Name="notesave1" Type="System.String" Scope="User">
+      <Value Profile="(Default)">Note Side 1</Value>
+    </Setting>
+    <Setting Name="notesave2" Type="System.String" Scope="User">
+      <Value Profile="(Default)">Note Side 2</Value>
+    </Setting>
+    <Setting Name="notesave3" Type="System.String" Scope="User">
+      <Value Profile="(Default)">Note Side 3</Value>
+    </Setting>
+    <Setting Name="notname1" Type="System.String" Scope="User">
+      <Value Profile="(Default)">Note 1</Value>
+    </Setting>
+    <Setting Name="notname2" Type="System.String" Scope="User">
+      <Value Profile="(Default)">Note 2</Value>
+    </Setting>
+    <Setting Name="notname3" Type="System.String" Scope="User">
+      <Value Profile="(Default)">Note 3</Value>
+    </Setting>
+    <Setting Name="tema" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">False</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>
